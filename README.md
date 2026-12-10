@@ -1,27 +1,51 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="600" alt="Branca Azevedo, Analista de Data Quality. Pipeline animado que aprova registros válidos e rejeita inválidos.">
+  <img src="assets/header-dark.svg" width="100%" alt="Branca Azevedo | Data Quality Analyst">
 </picture>
 
-Valido e analiso dados, e automatizo o que se repete. Curso Análise e Desenvolvimento de Sistemas e Sistemas para Internet.
+<h3 align="center">
+  Data Quality • Automação • Integração de Sistemas
+</h3>
 
-| Campo | Valor |
+<p align="center">
+  Transformo dados em informações confiáveis e processos repetitivos em soluções automatizadas.
+</p>
+
+---
+
+### Sobre mim
+
+Sou estudante de **Análise e Desenvolvimento de Sistemas** e **Sistemas para Internet**, com foco em qualidade de dados, automação e desenvolvimento de soluções.
+
+Gosto de investigar inconsistências, estruturar processos e desenvolver ferramentas que simplificam tarefas e aumentam a confiabilidade das informações.
+
+Tenho interesse especial em integração de sistemas, pipelines de dados e aplicação de inteligência artificial no desenvolvimento.
+
+### Tecnologias e ferramentas
+
+| Área | Tecnologias |
 |---|---|
-| Linguagens | Python, JavaScript, SQL, C, C++, HTML, CSS |
-| Web | Flask, React, Streamlit, REST APIs |
-| Dados e automação | ETL/ELT, SQLite, MySQL, Power Automate |
+| Linguagens | Python, JavaScript, SQL, C, C++ |
+| Desenvolvimento Web | HTML, CSS, Flask, React |
+| Dados | ETL/ELT, SQLite, MySQL |
+| Automação | Power Automate, Python |
+| APIs e integração | REST APIs |
 | Ferramentas | Git, GitHub, Azure DevOps, Linux, VS Code |
-| Em estudo | Engenharia de Dados, integração de sistemas, IA no desenvolvimento |
+| Em desenvolvimento | Engenharia de Dados, IA aplicada ao desenvolvimento |
 
-<!--
-Descomente quando os repositórios estiverem públicos.
-Em cada linha: que problema resolve, com o quê e qual o resultado.
+### Projetos
 
-## Projetos
+Projetos que representam minha prática em desenvolvimento, automação e integração de sistemas.
 
-- [Devops-monitor](https://github.com/Brancazevedo/Devops-monitor): 
-- [KairosV2](https://github.com/Brancazevedo/KairosV2): 
+- **[Devops-monitor](https://github.com/Brancazevedo/Devops-monitor)** — Monitoramento e acompanhamento de processos.
+- **[KairosV2](https://github.com/Brancazevedo/KairosV2)** — Projeto de desenvolvimento de solução web.
 
-Para o LinkedIn, troque SEU-USUARIO e mova a linha para fora do comentário:
-[LinkedIn](https://www.linkedin.com/in/SEU-USUARIO)
--->
+### Objetivo profissional
+
+Evoluir na área de tecnologia, contribuindo com soluções que conectem desenvolvimento, qualidade de dados e automação de processos.
+
+---
+
+<p align="center">
+  <i>Aprender, desenvolver, automatizar e melhorar continuamente.</i>
+</p>
