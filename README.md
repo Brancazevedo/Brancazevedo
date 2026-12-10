@@ -33,6 +33,24 @@ Tenho interesse especial em integração de sistemas, pipelines de dados e aplic
 | Ferramentas | Git, GitHub, Azure DevOps, Linux, VS Code |
 | Em desenvolvimento | Engenharia de Dados, IA aplicada ao desenvolvimento |
 
+<h2 align="center">📊 GitHub Analytics</h2>
+
+<p align="center">
+  <img height="165"
+    src="https://github-readme-stats.vercel.app/api?username=Brancazevedo&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
+  />
+
+  <img height="165"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Brancazevedo&layout=compact&theme=tokyonight&hide_border=true"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=Brancazevedo&theme=tokyonight&hide_border=true"
+    alt="GitHub Streak"
+  />
+</p>
 ### Projetos
 
 Projetos que representam minha prática em desenvolvimento, automação e integração de sistemas.
