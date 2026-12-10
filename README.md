@@ -36,15 +36,18 @@ Tenho interesse especial em integração de sistemas, pipelines de dados e aplic
 | Em desenvolvimento | Engenharia de Dados, IA aplicada ao desenvolvimento |
 <h3 align="center">🐍 Contribution Snake</h3>
 
-<p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/Brancazevedo/Brancazevedo/output/github-contribution-grid-snake-dark.svg">
+<p align="center">   <picture>     <source       media="(prefers-color-scheme: dark)"       srcset="https://raw.githubusercontent.com/Brancazevedo/Brancazevedo/output/github-contribution-grid-snake-dark.svg">
 
- 
-  </picture>
-</p>
+<source
+  media="(prefers-color-scheme: light)"
+  srcset="https://raw.githubusercontent.com/Brancazevedo/Brancazevedo/output/github-contribution-grid-snake.svg">
+
+<img
+  src="https://raw.githubusercontent.com/Brancazevedo/Brancazevedo/output/github-contribution-grid-snake.svg"
+  alt="GitHub Contribution Snake"
+  width="100%">
+
+  </picture> </p>
 <h2 align="center">📊 GitHub Analytics</h2>
 
 <p align="center">
