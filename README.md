@@ -34,23 +34,15 @@ Tenho interesse especial em integração de sistemas, pipelines de dados e aplic
 | APIs e integração | REST APIs |
 | Ferramentas | Git, GitHub, Azure DevOps, Linux, VS Code |
 | Em desenvolvimento | Engenharia de Dados, IA aplicada ao desenvolvimento |
-<h2 align="center">🐍 Contribution Snake</h2>
+<h3 align="center">🐍 Contribution Snake</h3>
 
 <p align="center">
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/Brancazevedo/Brancazevedo/output/github-snake-dark.svg"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/Brancazevedo/Brancazevedo/output/github-snake.svg"
-    />
-    <img
-      alt="GitHub Contribution Snake"
-      src="https://raw.githubusercontent.com/Brancazevedo/Brancazevedo/output/github-snake.svg"
-      width="100%"
-    />
+      srcset="https://raw.githubusercontent.com/Brancazevedo/Brancazevedo/output/github-contribution-grid-snake-dark.svg">
+
+ 
   </picture>
 </p>
 <h2 align="center">📊 GitHub Analytics</h2>
