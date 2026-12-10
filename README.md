@@ -2,7 +2,9 @@
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
   <img src="assets/header-dark.svg" width="100%" alt="Branca Azevedo | Data Quality Analyst">
 </picture>
-
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=70A5FD&center=true&vCenter=true&width=600&lines=Data+Quality+Analyst;Python+%7C+SQL+%7C+Automation;ETL%2FELT+%7C+REST+APIs;Transformando+dados+em+solu%C3%A7%C3%B5es" />
+</p>
 <h3 align="center">
   Data Quality • Automação • Integração de Sistemas
 </h3>
@@ -32,7 +34,25 @@ Tenho interesse especial em integração de sistemas, pipelines de dados e aplic
 | APIs e integração | REST APIs |
 | Ferramentas | Git, GitHub, Azure DevOps, Linux, VS Code |
 | Em desenvolvimento | Engenharia de Dados, IA aplicada ao desenvolvimento |
+<h2 align="center">🐍 Contribution Snake</h2>
 
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/Brancazevedo/Brancazevedo/output/github-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/Brancazevedo/Brancazevedo/output/github-snake.svg"
+    />
+    <img
+      alt="GitHub Contribution Snake"
+      src="https://raw.githubusercontent.com/Brancazevedo/Brancazevedo/output/github-snake.svg"
+      width="100%"
+    />
+  </picture>
+</p>
 <h2 align="center">📊 GitHub Analytics</h2>
 
 <p align="center">
